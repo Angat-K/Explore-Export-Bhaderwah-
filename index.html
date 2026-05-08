@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Bhaderwah | The Hidden Crown of Jammu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80'); /* Replace with a high-res photo of Bhaderwah */
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <nav class="flex justify-between items-center p-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="text-2xl font-bold text-emerald-800">Visit Bhaderwah</div>
+        <div class="space-x-6 hidden md:block">
+            <a href="#" class="hover:text-emerald-600 transition">Destinations</a>
+            <a href="#" class="hover:text-emerald-600 transition">History</a>
+            <a href="#" class="hover:text-emerald-600 transition">Stay</a>
+            <a href="#" class="bg-emerald-700 text-white px-5 py-2 rounded-full hover:bg-emerald-800">Plan a Trip</a>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 drop-shadow-lg">Escape to the Mini Switzerland</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto drop-shadow-md">Discover the untouched beauty, rich history, and vibrant culture of Bhaderwah.</p>
+            <a href="#explore" class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-lg text-lg font-semibold transition">Start Exploring</a>
+        </div>
+    </header>
+
+    <section id="explore" class="py-16 max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Plan Your Adventure</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition transform cursor-pointer">
+                <div class="h-48 bg-slate-200"></div> <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Adventure & Treks</h3>
+                    <p class="text-slate-600">From Padri Pass to Jai Valley, find your next trail.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition transform cursor-pointer">
+                <div class="h-48 bg-slate-200"></div> <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Local Homestays</h3>
+                    <p class="text-slate-600">Experience authentic hospitality with local partners.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition transform cursor-pointer">
+                <div class="h-48 bg-slate-200"></div> <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">History & Culture</h3>
+                    <p class="text-slate-600">Explore ancient temples and the legendary Vasuki Nag.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-emerald-900 text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-bold mb-4">Want a Custom Itinerary?</h2>
+                <p class="text-emerald-100">Tell us your dates and we'll connect you with local experts.</p>
+            </div>
+            <form class="w-full md:w-auto bg-white p-2 rounded-lg flex flex-col sm:flex-row gap-2">
+                <input type="email" placeholder="Your Email" class="px-4 py-2 text-slate-800 rounded outline-none w-full sm:w-64">
+                <button class="bg-emerald-600 hover:bg-emerald-700 px-6 py-2 rounded font-bold transition">Get Started</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-white text-center text-slate-500 border-t">
+        <p>&copy; 2026 Visit Bhaderwah. Supporting local tourism.</p>
+    </footer>
+
+</body>
+</html>
